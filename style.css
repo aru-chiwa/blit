@@ -1146,13 +1146,12 @@ img {
 }
 .contact-page {
   padding: var(--main-spacing);
-  animation: fadeUp 0.9s ease-out forwards;
+  animation: fadeUp 1s ease-out both;
 }
 .contact-hero {
   text-align: center;
   margin-bottom: 5rem;
-  opacity: 0;
-  animation: fadeUp 1s ease-out forwards;
+  animation: fadeUp 1s ease-out both;
 }
 .contact-hero h2 {
   font-family: var(--title-family);
@@ -1173,8 +1172,7 @@ img {
 }
 .contact-info {
   flex: 1;
-  opacity: 0;
-  animation: fadeLeft 1s ease-out forwards;
+  animation: fadeLeft 1s ease-out both;
   animation-delay: 0.3s;
 }
 
@@ -1201,9 +1199,7 @@ img {
   padding: 2.5rem;
   border-radius: 0.8rem;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-
-  opacity: 0;
-  animation: fadeRight 1s ease-out forwards;
+  animation: fadeRight 1s ease-out both;
   animation-delay: 0.5s;
 
   transition:
