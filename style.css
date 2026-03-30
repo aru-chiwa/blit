@@ -56,6 +56,10 @@
   }
 }
 
+html, body {
+  overflow-x: hidden;
+}
+
 body {
   background-color: var(--white-light);
   font-family: var(--text-family);
